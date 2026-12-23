@@ -1,0 +1,3 @@
+# ESP-IDF compiles with GCC, and clangd rejects many of its -f and -m flags.
+CompileFlags:
+  Remove: [-f*, -m*]
